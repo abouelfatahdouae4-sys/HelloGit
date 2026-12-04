@@ -1,2 +1,2 @@
 Hi Git, I'm using you
-s
+sSecond line
